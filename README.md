@@ -1,3 +1,4 @@
+<img width="1584" height="2340" alt="Welcome to the Vice İnk" src="https://github.com/user-attachments/assets/23ee3f63-a710-4b1d-b14f-47d5b8d3c153" />
 # 🌴 Vice Ink: Oceanic 3D (`viceink.koplugin`)
 
 ![Platform](https://img.shields.io/badge/Platform-KOReader-black)
